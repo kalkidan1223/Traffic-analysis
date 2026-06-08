@@ -1,0 +1,58 @@
+{
+  "split_timestamp": "2026-01-01T15:17:02.265949",
+  "test_size": 0.2,
+  "validation_size": 0.1,
+  "random_state": 42,
+  "stratified": true,
+  "splits_info": {
+    "train": {
+      "samples": 557240,
+      "features": 34
+    },
+    "test": {
+      "samples": 154789,
+      "features": 34
+    },
+    "validation": {
+      "samples": 61916,
+      "features": 34
+    }
+  },
+  "target_variable": "most_severe_injury",
+  "feature_names": [
+    "crash_date",
+    "traffic_control_device",
+    "weather_condition",
+    "lighting_condition",
+    "first_crash_type",
+    "trafficway_type",
+    "alignment",
+    "roadway_surface_cond",
+    "road_defect",
+    "crash_type",
+    "intersection_related_i",
+    "damage",
+    "prim_contributory_cause",
+    "num_units",
+    "injuries_total",
+    "injuries_fatal",
+    "injuries_incapacitating",
+    "injuries_non_incapacitating",
+    "injuries_reported_not_evident",
+    "injuries_no_indication",
+    "crash_hour",
+    "crash_day_of_week",
+    "crash_month",
+    "is_night",
+    "is_morning_rush",
+    "is_evening_rush",
+    "time_period",
+    "is_weekend",
+    "has_severe_injury",
+    "injury_rate",
+    "bad_weather",
+    "risk_score",
+    "night_bad_weather",
+    "weekend_night"
+  ]
+}

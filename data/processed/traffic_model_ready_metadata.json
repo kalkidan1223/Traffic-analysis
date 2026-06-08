@@ -1,0 +1,155 @@
+{
+  "preparation_timestamp": "2026-01-01T15:16:34.685718",
+  "original_shape": [
+    209306,
+    24
+  ],
+  "final_shape": [
+    773945,
+    35
+  ],
+  "target_variable": "most_severe_injury",
+  "preparation_steps": [
+    {
+      "step": "data_loading",
+      "action": "loaded_data",
+      "shape_before": null,
+      "shape_after": [
+        209306,
+        24
+      ],
+      "details": "Loaded 209,306 records"
+    },
+    {
+      "step": "outlier_treatment",
+      "action": "iqr_capping",
+      "shape_before": [
+        209306,
+        24
+      ],
+      "shape_after": [
+        209306,
+        24
+      ],
+      "details": "Treated 65,266 outliers in 4 features"
+    },
+    {
+      "step": "data_transformation",
+      "action": "log_transform",
+      "shape_before": [
+        209306,
+        24
+      ],
+      "shape_after": [
+        209306,
+        24
+      ],
+      "details": "Log-transformed 4 features: injuries_total, injuries_fatal, injuries_reported_not_evident, injuries_no_indication"
+    },
+    {
+      "step": "feature_engineering",
+      "action": "create_features",
+      "shape_before": [
+        209306,
+        24
+      ],
+      "shape_after": [
+        209306,
+        35
+      ],
+      "details": "Created 11 new features: is_night, is_morning_rush, is_evening_rush, time_period, is_weekend, has_severe_injury, injury_rate, bad_weather, risk_score, night_bad_weather, weekend_night"
+    },
+    {
+      "step": "feature_encoding",
+      "action": "label_encoding",
+      "shape_before": [
+        209306,
+        35
+      ],
+      "shape_after": [
+        209306,
+        35
+      ],
+      "details": "Encoded 14 categorical features"
+    },
+    {
+      "step": "feature_scaling",
+      "action": "standard_scaling",
+      "shape_before": [
+        209306,
+        35
+      ],
+      "shape_after": [
+        209306,
+        35
+      ],
+      "details": "Scaled 24 features using standard method"
+    },
+    {
+      "step": "imbalance_handling",
+      "action": "smote_resampling",
+      "shape_before": [
+        209306,
+        35
+      ],
+      "shape_after": [
+        773945,
+        35
+      ],
+      "details": "Applied SMOTE: 209,306 \u2192 773,945 samples"
+    }
+  ],
+  "encoders_info": {
+    "crash_date": 189087,
+    "traffic_control_device": 19,
+    "weather_condition": 12,
+    "lighting_condition": 6,
+    "first_crash_type": 18,
+    "trafficway_type": 20,
+    "alignment": 6,
+    "roadway_surface_cond": 7,
+    "road_defect": 7,
+    "crash_type": 2,
+    "intersection_related_i": 2,
+    "damage": 3,
+    "prim_contributory_cause": 40,
+    "most_severe_injury": 5
+  },
+  "feature_names": [
+    "crash_date",
+    "traffic_control_device",
+    "weather_condition",
+    "lighting_condition",
+    "first_crash_type",
+    "trafficway_type",
+    "alignment",
+    "roadway_surface_cond",
+    "road_defect",
+    "crash_type",
+    "intersection_related_i",
+    "damage",
+    "prim_contributory_cause",
+    "num_units",
+    "injuries_total",
+    "injuries_fatal",
+    "injuries_incapacitating",
+    "injuries_non_incapacitating",
+    "injuries_reported_not_evident",
+    "injuries_no_indication",
+    "crash_hour",
+    "crash_day_of_week",
+    "crash_month",
+    "is_night",
+    "is_morning_rush",
+    "is_evening_rush",
+    "time_period",
+    "is_weekend",
+    "has_severe_injury",
+    "injury_rate",
+    "bad_weather",
+    "risk_score",
+    "night_bad_weather",
+    "weekend_night",
+    "most_severe_injury"
+  ]
+}

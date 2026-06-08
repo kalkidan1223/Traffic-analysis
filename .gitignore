@@ -1,0 +1,57 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pdb
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# macOS files
+.DS_Store
+
+# Python bytecode cache
+.python-version
+
+# Optional local environment files
+.env
+*.env
+
+# Streamlit cache
+.streamlit/
+
+# Model artifacts and output artifacts
+*.joblib
+*.pkl
+*.model
+
+# Ignore runtime files
+*.sqlite3
+
+# Ignore local dataset downloads if added outside version control
+data/raw/*.csv
